@@ -1,0 +1,4 @@
+# Instructions for extracting chart data
+1. Fetch the interactive chart.
+2. Parse the embedded JSON/SVG values.
+3. Output the exact mapping of date codes to whole-dollar integers.
